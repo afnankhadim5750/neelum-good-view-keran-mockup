@@ -1,0 +1,67 @@
+{
+ "slug": "neelum-good-view-keran-mockup",
+ "business": "Neelum Good View, Keran (Neelum Valley)",
+ "date": "2026-12-20",
+ "day": 47,
+ "archetype": "Asymmetric photo collage",
+ "hero": "Photo mosaic/collage of valley + river + room + chai with offset headline block overlapping the grid",
+ "fonts": [
+  "Libre Caslon Text (display, self-hosted latin woff2 400/700/italic)",
+  "Public Sans (body, self-hosted latin woff2 400-800)"
+ ],
+ "fonts_note": "Assigned pair; each appears in prior design-log entries (grep 8 hits each incl. mentions) \u2014 kept per brief, self-hosted",
+ "colour": "Mist white #F7F8F5, deep pine #1E4634, river slate #3E5C5A, soft moss #8FA98F; no orange UI",
+ "nav": [
+  "Valley View",
+  "Rooms",
+  "Restaurant",
+  "Grounds",
+  "Gallery",
+  "Reserve"
+ ],
+ "signature": [
+  "sticky-scroll gallery",
+  "tabbed stay/dining",
+  "map/hours card"
+ ],
+ "section_order": [
+  "collage hero",
+  "trust strip (4.4/633, Keran, restaurant, free parking, 24h desk)",
+  "Valley View",
+  "Rooms with tabbed stay/dining",
+  "Restaurant",
+  "Grounds",
+  "sticky-scroll Gallery",
+  "Why guests choose",
+  "Finding us map/hours card",
+  "FAQ",
+  "Reserve",
+  "footer"
+ ],
+ "image_ids": [
+  "pexels:2774414",
+  "pexels:14196123",
+  "pexels:271624",
+  "pexels:4474392",
+  "pexels:6434612",
+  "pexels:37098141",
+  "pexels:23886253",
+  "pexels:26729400",
+  "pexels:10875184",
+  "pexels:27977034",
+  "pexels:20628812",
+  "pexels:8572830",
+  "pexels:5094859",
+  "pexels:12266768",
+  "pexels:9271505",
+  "pexels:34061199",
+  "pexels:5865568",
+  "pexels:4992618",
+  "pexels:33237976",
+  "pexels:28441052",
+  "pexels:18805713",
+  "pexels:35324054"
+ ],
+ "image_count": 22,
+ "images_note": "All viewed via 3 contact sheets (72 candidates); none in design-log.json (filtered before download); WebP 1600/800 srcset, each <250KB"
+}

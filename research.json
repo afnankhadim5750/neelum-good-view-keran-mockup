@@ -1,0 +1,38 @@
+{
+ "business": "Neelum Good View",
+ "city": "Keran (Neelum Valley)",
+ "type": "Hotel / resort with restaurant",
+ "address": "Neelum Valley Road, Keran, Neelum Valley, Azad Jammu & Kashmir, Pakistan",
+ "phone": "+92 330 2099579",
+ "phone_sources": [
+  {
+   "source": "Google Hotels entity, crawl 26 days before 2026-12-20: +92 330 2099579",
+   "url": "https://www.google.co.in/travel/hotels/entity/ChkI7J-kudKJrJIMGg0vZy8xMW41bmhucnByEAE"
+  },
+  {
+   "source": "Meta place page: Phone +923302099579, Active",
+   "url": "https://meta.ai?place_id=621284846931563"
+  }
+ ],
+ "rating": 4.4,
+ "review_count": 633,
+ "rating_source": "impt.pk 4.4/633 crawl 23 hours before 2026-12-20 https://www.impt.pk/hotels/neelum-valley/neelum-good-view-15597637/ ; Evendo 4.4/611 crawl 1-6 days corroborates",
+ "hours": "24-hour front desk per earlier impt; restaurant hours not published",
+ "signature_items": [
+  "restaurant",
+  "free parking"
+ ],
+ "review_themes": [
+  "Scenery/views across river praised (impt Roman K. 5/5)",
+  "Comfortable rooms, tasteful decor (impt DAWOOD S. 5/5)"
+ ],
+ "no_website_evidence": "Searches 2026-12-20 found Google/impt/Evendo/Meta only; no official domain.",
+ "logo_status": "Plain wordmark - no verified real logo found.",
+ "source_file": "~/workspace/goals/daily-pakistani-business-demo-websites/hidden_files/hunt-day47.json picks[1]",
+ "unverified": [
+  "prices ('Prices on request' once)",
+  "room types/count",
+  "menu",
+  "restaurant hours"
+ ]
+}
